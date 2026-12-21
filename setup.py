@@ -53,6 +53,8 @@ setup(
     license="MIT",
     install_requires=[
         "requests>=2.31.0",
+        "certifi>=2026.10.18",
+        "urllib3>=2.8.0; python_version >= '3.10'",
         "typing-extensions; python_version < '3.8.0'",
         "deprecated"
     ],
